@@ -58,6 +58,10 @@ Source: [Chicago Crime Data](https://data.cityofchicago.org/Public-Safety/Crimes
 - matplotlib, seaborn
 - scikit-learn (regression metrics)
 
+## Tableau Dashboard
+
+🔗 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/views/DashboardsCore/MainDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 ## Repository Structure
 
 ```
